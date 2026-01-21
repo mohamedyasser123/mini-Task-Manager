@@ -14,7 +14,7 @@ const handelSubmit=e=>{
       title,
       completed: false
     };
-    dispatch({type:"ADD_TASK",payloaad:newtask});
+    dispatch({type:"ADD_TASK",payload:newtask});
     setTitle("");
     inputRef.current.focus();
 }
